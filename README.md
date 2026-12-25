@@ -107,7 +107,7 @@ The dataset was created specifically for this portfolio project. It is not actua
 
 ### Executive Dashboard
 
-https://github.com/pramodranpariya/reebok-sales-business-performance-dashboard-powerbi/blob/main/Reebok-sales-business-performance-dashboard-2023-2025.png
+![Reebok Sales & Business Performance Dashboard](https://github.com/pramodranpariya/reebok-sales-business-performance-dashboard-powerbi/blob/main/Reebok-sales-business-performance-dashboard-2023-2025.png)
 
 ---
 
